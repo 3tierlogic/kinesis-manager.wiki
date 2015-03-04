@@ -71,7 +71,7 @@ An attempt to
 * blocking: multiple logical messages packed into blocks
 * segmentation: blocks segmented into physical messages
   * block-cluster: Kinesis putRecords bulk operation
-* pulse-queue: a method of processing data concurrently/asynchronously
+* [pulse-queue](https://github.com/3tierlogic/kinesis-manager/wiki/Pulse-Queue): a method of processing data concurrently/asynchronously
   * uses [ConcurrentLinkedQueue](http://docs.oracle.com/javase/7/docs/api/java/util/concurrent/ConcurrentLinkedQueue.html) and [Akka Futures](http://doc.akka.io/docs/akka/2.0.1/scala/futures.html)
   * pulse: time over which logical message or block-cluster is collected and flushed
   * Futures operate on separate threads and update the queue with completed results using non-blocking data structures: Compare And Swap (CAS)
