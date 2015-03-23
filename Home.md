@@ -19,7 +19,7 @@ The basic idea is that Kineis Manager offers a simple way to ingest messages at 
 
 * each message durable for up to 24 hours
 * Producer Throughput: 1,000 message per second per shard
-* Consumer Throughput: 4 messages per sedond per shard
+* Consumer Throughput: 4 messages per second per shard
 * Maximum Message Size: 51,200 bytes
 * bulk putRecordsRequest
   * 500 messages
@@ -60,8 +60,8 @@ An attempt to
 
 ### Limits
 
-* unlimited logical message size
-  * well, a lot bigger than 51200 bytes
+* logical message size
+  * O(Java Integer.MAX_VALUE)
 * faster logical message rate
   * where application message size < 51200 bytes
   * slower where size > 51200 bytes
